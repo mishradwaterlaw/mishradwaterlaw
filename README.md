@@ -25,7 +25,7 @@ Information Technology student. I build backend systems and contribute to open s
 
 | Project | Org | What I did |
 |---|---|---|
-| [kueue](https://github.com/kubernetes-sigs/kueue) | CNCF / kubernetes-sigs | Merged PR #17059 — fixed Kubernetes 1.35 API regression in MultiKueue re-dispatch eviction loop; merged PR #21063 — fixed a test panic in `TestCustomLogProcessor` by switching to `t.Fatalf`; open PR #17590 — scheduler fix so `TryNextFlavor` correctly falls back to a later ResourceFlavor instead of preempting workloads under TAS preemption |
+| [kueue](https://github.com/kubernetes-sigs/kueue) | CNCF / kubernetes-sigs | Merged PR #17059 — fixed Kubernetes 1.35 API regression in MultiKueue re-dispatch eviction loop<br>Merged PR #21063 — fixed a test panic in `TestCustomLogProcessor` by switching to `t.Fatalf`<br>Open PR #17590 — scheduler fix so `TryNextFlavor` correctly falls back to a later ResourceFlavor instead of preempting workloads under TAS preemption |
 | [Headlamp](https://github.com/headlamp-k8s/headlamp) | CNCF Sandbox | Fixed RBAC permission bug (#5908), React Hooks violations (#6769), argument injection and WebSocket hijacking vulnerabilities |
 | [Layer5](https://github.com/layer5io/layer5) | CNCF Member Org | Dark mode implementation (#7761), CSS layout fixes (#7764, #7743) |
 
